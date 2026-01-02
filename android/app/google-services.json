@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1099269124826",
+    "project_id": "cloudmessager-9225b",
+    "storage_bucket": "cloudmessager-9225b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1099269124826:android:2b375e49c3578169e36be3",
+        "android_client_info": {
+          "package_name": "com.example.cloudmessager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-qxROFGpHS7kGAzd68LWuNTqHeIwdJj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
